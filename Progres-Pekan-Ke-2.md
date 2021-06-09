@@ -1,0 +1,1 @@
+Sesuai dengan roadmap yang telah saya buat pada pekan ke satu, pada pekan kedua yaitu penentuan final project yang akan dibuat dan mendesign halaman login serta tampilan halaman project yang sudah dalam peningkatan kira-kira 10%.
