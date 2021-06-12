@@ -1,1 +1,1 @@
-Pada pekan ketiga saya membuat halaman dashboard dari project yang saya buat namun belum sepenuhnya jadi.Akan terdapat beberapa perubahan nantinya pada bagian dashboard tersebut.
+Pada pekan ketiga saya membuat halaman dashboard dari project yang saya buat namun belum sepenuhnya jadi.Akan terdapat beberapa perubahan nantinya pada bagian dashboard tersebut.Progres pekan ketiga 30%.
